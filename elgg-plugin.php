@@ -6,7 +6,7 @@ require_once(__DIR__ . '/lib/functions.php');
 
 return [
 	'plugin' => [
-		'version' => '11.0.3',
+		'version' => '12.0',
 	],
 	'bootstrap' => Bootstrap::class,
 	'actions' => [
